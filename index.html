@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmanuel's Bistro | Fine Dining Experience</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a class="logo" href="#">Emmanuel's Bistro</a>
+        <input type="checkbox" id="nav-toggle" class="nav-checkbox" />
+        <label for="nav-toggle" class="nav-toggle-label">☰</label>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Welcome to Emmanuel's Bistro</h1>
+        <p>Experience the Art of Fine Dining</p>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+      </div>
+    </section>
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Signature Dishes</h2>
+          <p>Crafted with passion by Chef Emmanuel Langat</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="images/truffle-risotto.jpg" alt="Truffle Risotto" />
+              <span class="price">$28</span>
+            </div>
+            <div class="menu-info">
+              <h3>Truffle Risotto</h3>
+              <p>
+                Creamy Arborio rice with black truffle, parmesan, and wild
+                mushrooms.
+              </p>
+              <span class="badge chef-choice">Chef's Choice</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="images/grilled-salmon.jpg" alt="Grilled Salmon" />
+              <span class="price">$32</span>
+            </div>
+            <div class="menu-info">
+              <h3>Herb-Crusted Salmon</h3>
+              <p>
+                Fresh Atlantic salmon with dill crust, served with asparagus and
+                lemon butter sauce.
+              </p>
+              <span class="badge healthy">Healthy</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="images/fillet-mignon.jpg" alt="Beef Tenderloin" />
+              <span class="price">$45</span>
+            </div>
+            <div class="menu-info">
+              <h3>Filet Mignon</h3>
+              <p>
+                Premium beef tenderloin with red wine reduction, truffle mashed
+                potatoes.
+              </p>
+              <span class="badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="images/chef-Emmanuel.jpg" alt="Chef Emmanuel Langat" />
+          </div>
+          <div class="about-content">
+            <h2>Our Story</h2>
+            <p class="lead">
+              Founded by Chef Emmanuel Langat, our bistro brings together
+              traditional techniques and modern innovation.
+            </p>
+            <p>
+              Emmanuel's culinary journey began in the heart of Kenya and took
+              him across Europe, where he mastered the art of French cuisine.
+              Today, he combines his heritage with classical training to create
+              dishes that tell a story on every plate.
+            </p>
+            <p>
+              At Emmanuel's Bistro, we believe in sustainable sourcing, seasonal
+              ingredients, and the magic that happens when food is prepared with
+              love.
+            </p>
+            <p class="signature">— Chef Emmanuel Langat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Make a Reservation</h2>
+          <p>Book your table for an unforgettable dining experience</p>
+        </div>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="full-name"
+                placeholder="MC LANGAT"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="langat@example.com"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="date">Reservation Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Special Requests</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Any dietary restrictions or special occasions?"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-full">Reserve Table</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <div class="container">
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+        </div>
+        <p>&copy; 2024 Emmanuel's Bistro. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
